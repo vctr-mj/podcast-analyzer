@@ -1,0 +1,64 @@
+# ============================================
+# Secrets & Credentials
+# ============================================
+.env
+credentials/*.json
+credentials/*.p12
+credentials/*
+!credentials/.gitkeep
+service-account*.json
+
+# ============================================
+# Datos locales (audio y análisis)
+# ============================================
+data/audio/*
+data/analysis/*
+!data/audio/.gitkeep
+!data/analysis/.gitkeep
+
+# ============================================
+# Notas internas (uso personal)
+# ============================================
+NOTAS_INTERNAS.md
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# ============================================
+# IDE
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================
+# Testing & Coverage
+# ============================================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/

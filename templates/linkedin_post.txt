@@ -1,0 +1,13 @@
+{hook}
+
+{cuerpo}
+
+{libros_recursos}
+
+{cierre}
+
+{creditos}
+
+{video_link}
+
+{hashtags}
